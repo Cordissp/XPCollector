@@ -1,0 +1,6 @@
+name: XPCollector
+version: 1.0.0
+main: com.xpcollector.XPCollector
+api-version: "1.20"
+description: Öldürülen oyunculardan düşen XP'yi doğrudan öldürene yönlendirir.
+author: Cordissp
